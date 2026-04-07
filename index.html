@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Oughtomate — AI Automation for Marketing Agencies</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            brand: '#0F172A',
+            accent: '#6366F1',
+            light: '#F8FAFC',
+          },
+          fontFamily: {
+            sans: ['Inter', 'system-ui', 'sans-serif'],
+          },
+        },
+      },
+    }
+  </script>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+</head>
+<body class="bg-white text-brand font-sans antialiased">
+
+  <!-- Nav -->
+  <nav class="fixed top-0 left-0 right-0 z-50 bg-white border-b border-gray-100">
+    <div class="max-w-5xl mx-auto px-6 py-4 flex items-center justify-between">
+      <span class="text-lg font-semibold tracking-tight">Oughtomate</span>
+      <a href="#contact" class="text-sm font-medium bg-accent text-white px-4 py-2 rounded-lg hover:bg-indigo-700 transition">Book a call</a>
+    </div>
+  </nav>
+
+  <!-- Hero -->
+  <section class="pt-36 pb-24 px-6 max-w-5xl mx-auto">
+    <div class="max-w-2xl">
+      <p class="text-accent text-sm font-semibold uppercase tracking-widest mb-4">AI Automation for Marketing Agencies</p>
+      <h1 class="text-5xl font-bold leading-tight mb-6">Your client reports.<br/>Written and sent automatically.</h1>
+      <p class="text-gray-500 text-xl leading-relaxed mb-10">We build AI systems that pull your campaign data, write professional performance reports, and deliver them to your clients — every month, without you lifting a finger.</p>
+      <a href="#contact" class="inline-block bg-accent text-white text-base font-medium px-7 py-3.5 rounded-lg hover:bg-indigo-700 transition">Book a free demo</a>
+    </div>
+  </section>
+
+  <!-- Problem -->
+  <section class="bg-gray-50 py-20 px-6">
+    <div class="max-w-5xl mx-auto">
+      <h2 class="text-3xl font-bold mb-12">Sound familiar?</h2>
+      <div class="grid md:grid-cols-3 gap-8">
+        <div class="bg-white rounded-2xl p-7 border border-gray-100">
+          <div class="text-3xl mb-4">⏱</div>
+          <h3 class="font-semibold text-lg mb-2">Hours lost every month</h3>
+          <p class="text-gray-500 text-sm leading-relaxed">You spend 5–15 hours each month manually compiling data and writing reports your clients expect.</p>
+        </div>
+        <div class="bg-white rounded-2xl p-7 border border-gray-100">
+          <div class="text-3xl mb-4">📊</div>
+          <h3 class="font-semibold text-lg mb-2">Copy-pasting from multiple platforms</h3>
+          <p class="text-gray-500 text-sm leading-relaxed">Meta, Google Ads, LinkedIn — pulling numbers from every platform and formatting them into a deck is tedious and error-prone.</p>
+        </div>
+        <div class="bg-white rounded-2xl p-7 border border-gray-100">
+          <div class="text-3xl mb-4">🔁</div>
+          <h3 class="font-semibold text-lg mb-2">Same process, every single month</h3>
+          <p class="text-gray-500 text-sm leading-relaxed">It never gets easier. As you grow, the reporting burden grows with you — unless you automate it.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- How it works -->
+  <section class="py-20 px-6">
+    <div class="max-w-5xl mx-auto">
+      <h2 class="text-3xl font-bold mb-4">How it works</h2>
+      <p class="text-gray-500 text-lg mb-14">We build a custom automation that runs in the background — no new tools to learn, no workflow changes.</p>
+      <div class="grid md:grid-cols-4 gap-6">
+        <div class="text-center">
+          <div class="w-12 h-12 rounded-full bg-accent text-white flex items-center justify-center text-lg font-bold mx-auto mb-4">1</div>
+          <h3 class="font-semibold mb-2">Connect your data</h3>
+          <p class="text-gray-500 text-sm">We link your ad platforms — Meta, Google Ads, and more — directly to your system.</p>
+        </div>
+        <div class="text-center">
+          <div class="w-12 h-12 rounded-full bg-accent text-white flex items-center justify-center text-lg font-bold mx-auto mb-4">2</div>
+          <h3 class="font-semibold mb-2">Data is pulled automatically</h3>
+          <p class="text-gray-500 text-sm">On a schedule you set, the system collects all campaign metrics across every client.</p>
+        </div>
+        <div class="text-center">
+          <div class="w-12 h-12 rounded-full bg-accent text-white flex items-center justify-center text-lg font-bold mx-auto mb-4">3</div>
+          <h3 class="font-semibold mb-2">AI writes the report</h3>
+          <p class="text-gray-500 text-sm">Claude analyses the data and writes a professional, insight-driven report tailored to each client.</p>
+        </div>
+        <div class="text-center">
+          <div class="w-12 h-12 rounded-full bg-accent text-white flex items-center justify-center text-lg font-bold mx-auto mb-4">4</div>
+          <h3 class="font-semibold mb-2">Client receives it</h3>
+          <p class="text-gray-500 text-sm">The report lands in your client's inbox automatically. You didn't touch a thing.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Pricing -->
+  <section class="bg-gray-50 py-20 px-6">
+    <div class="max-w-5xl mx-auto">
+      <h2 class="text-3xl font-bold mb-4">Simple pricing</h2>
+      <p class="text-gray-500 text-lg mb-14">One setup fee. One monthly retainer. No surprises.</p>
+      <div class="grid md:grid-cols-2 gap-8 max-w-3xl">
+        <div class="bg-white rounded-2xl p-8 border border-gray-100">
+          <h3 class="font-semibold text-lg mb-1">Starter</h3>
+          <p class="text-gray-400 text-sm mb-6">For agencies with up to 5 clients</p>
+          <div class="mb-6">
+            <span class="text-4xl font-bold">8,000</span>
+            <span class="text-gray-400 ml-1">DKK setup</span>
+            <div class="text-gray-400 text-sm mt-1">+ 1,500 DKK / month</div>
+          </div>
+          <ul class="space-y-3 text-sm text-gray-600 mb-8">
+            <li class="flex items-center gap-2"><span class="text-accent">✓</span> Automated monthly reporting</li>
+            <li class="flex items-center gap-2"><span class="text-accent">✓</span> Up to 5 client reports</li>
+            <li class="flex items-center gap-2"><span class="text-accent">✓</span> Email delivery</li>
+            <li class="flex items-center gap-2"><span class="text-accent">✓</span> Google Sheets integration</li>
+            <li class="flex items-center gap-2"><span class="text-accent">✓</span> Ongoing support</li>
+          </ul>
+          <a href="#contact" class="block text-center border border-accent text-accent font-medium py-3 rounded-lg hover:bg-accent hover:text-white transition text-sm">Get started</a>
+        </div>
+        <div class="bg-accent rounded-2xl p-8 text-white">
+          <h3 class="font-semibold text-lg mb-1">Growth</h3>
+          <p class="text-indigo-200 text-sm mb-6">For agencies wanting full automation</p>
+          <div class="mb-6">
+            <span class="text-4xl font-bold">15,000</span>
+            <span class="text-indigo-200 ml-1">DKK setup</span>
+            <div class="text-indigo-200 text-sm mt-1">+ 2,500 DKK / month</div>
+          </div>
+          <ul class="space-y-3 text-sm text-indigo-100 mb-8">
+            <li class="flex items-center gap-2"><span class="text-white">✓</span> Everything in Starter</li>
+            <li class="flex items-center gap-2"><span class="text-white">✓</span> Unlimited clients</li>
+            <li class="flex items-center gap-2"><span class="text-white">✓</span> Direct Meta & Google Ads connection</li>
+            <li class="flex items-center gap-2"><span class="text-white">✓</span> Zero manual data entry</li>
+            <li class="flex items-center gap-2"><span class="text-white">✓</span> Custom report branding</li>
+          </ul>
+          <a href="#contact" class="block text-center bg-white text-accent font-medium py-3 rounded-lg hover:bg-indigo-50 transition text-sm">Get started</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact -->
+  <section id="contact" class="py-20 px-6">
+    <div class="max-w-5xl mx-auto">
+      <div class="max-w-xl">
+        <h2 class="text-3xl font-bold mb-4">Book a free demo</h2>
+        <p class="text-gray-500 text-lg mb-10">We'll show you exactly what your automated reports will look like — using your own client data. No commitment required.</p>
+        <form class="space-y-4">
+          <div class="grid grid-cols-2 gap-4">
+            <div>
+              <label class="block text-sm font-medium mb-1.5">First name</label>
+              <input type="text" class="w-full border border-gray-200 rounded-lg px-4 py-3 text-sm focus:outline-none focus:ring-2 focus:ring-accent" placeholder="Lars" />
+            </div>
+            <div>
+              <label class="block text-sm font-medium mb-1.5">Last name</label>
+              <input type="text" class="w-full border border-gray-200 rounded-lg px-4 py-3 text-sm focus:outline-none focus:ring-2 focus:ring-accent" placeholder="Jensen" />
+            </div>
+          </div>
+          <div>
+            <label class="block text-sm font-medium mb-1.5">Work email</label>
+            <input type="email" class="w-full border border-gray-200 rounded-lg px-4 py-3 text-sm focus:outline-none focus:ring-2 focus:ring-accent" placeholder="lars@agency.dk" />
+          </div>
+          <div>
+            <label class="block text-sm font-medium mb-1.5">Agency name</label>
+            <input type="text" class="w-full border border-gray-200 rounded-lg px-4 py-3 text-sm focus:outline-none focus:ring-2 focus:ring-accent" placeholder="Agency name" />
+          </div>
+          <div>
+            <label class="block text-sm font-medium mb-1.5">How many clients do you report to monthly?</label>
+            <select class="w-full border border-gray-200 rounded-lg px-4 py-3 text-sm focus:outline-none focus:ring-2 focus:ring-accent text-gray-600">
+              <option>1–5</option>
+              <option>6–15</option>
+              <option>16–30</option>
+              <option>30+</option>
+            </select>
+          </div>
+          <button type="submit" class="w-full bg-accent text-white font-medium py-3.5 rounded-lg hover:bg-indigo-700 transition text-sm">Book my free demo</button>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="border-t border-gray-100 py-8 px-6">
+    <div class="max-w-5xl mx-auto flex items-center justify-between">
+      <span class="text-sm font-semibold">Oughtomate</span>
+      <span class="text-gray-400 text-sm">Copenhagen, Denmark</span>
+    </div>
+  </footer>
+
+</body>
+</html>
